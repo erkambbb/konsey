@@ -101,3 +101,10 @@ class TestCouncil(unittest.TestCase):
             self.assertEqual(path.stat().st_mode & 0o077, 0)
             with self.assertRaises(FileExistsError):
                 self.simulate(["AAAB", "AAAA"], path)
+
+    def test_tied_trials(self):
+        from collections import Counter
+
+        from konsey import shortlist
+
+        self.assertEqual(shortlist("ABCD", Counter("ABBD")), ["B", "A", "D"])

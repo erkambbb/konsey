@@ -55,3 +55,5 @@ python3 -m unittest discover -s tests
 ## Gizlilik ve maliyet
 
 Tartışma konusunu, yanıtları ve önerileri katılımcı servisler işler. Kişisel, gizli veya hassas veri kullanma. API anahtarını depoya yazma. Gemini istemi yerel komut satırında görünebilir. CLI araçlarının kendi kayıt ve saklama ayarları geçerlidir. Yerel raporları yayımlamadan önce incele. Her tur kota veya kredi tüketebilir. Testler çevrimdışı çalışır.
+
+Uzlaşı çıkmazsa eğitim modunda son oylamanın ilk iki sırasındaki deney kolları adetleriyle listelenir. İkinci sırada eşitlik varsa tüm eşit seçenekler korunur. Bu liste JSON raporundaki `deney_kollari` alanında da bulunur.
