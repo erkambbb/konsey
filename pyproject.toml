@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "konsey-cli"
+version = "0.2.0"
+requires-python = ">=3.10"
+description = "Türkçe çok turlu model tartışmaları ve sayısal oylama"
+readme = "README.md"
+
+[project.scripts]
+konsey = "konsey:run"
+
+[tool.setuptools]
+py-modules = ["konsey"]
